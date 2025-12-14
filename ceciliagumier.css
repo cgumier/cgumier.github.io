@@ -1,0 +1,195 @@
+/* GLOBAL STYLES */
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f5eee7;       /* warm light beige */
+  color: #3b2a23;                  /* deep brown for text */
+}
+
+/* GENERAL TEXT */
+p {
+  color: #3b2a23;
+  font-size: 1.05rem;              
+  line-height: 1.6;
+}
+
+/* TITLES */
+h1, h2, h3 {
+  color: #3b2a23;
+  letter-spacing: 0.03em;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+.salon-about hr,
+#section-products hr {
+  border-top: 2px solid #c49a6c;   /* soft golden brown */
+  width: 80px;
+}
+
+.myheroimage {
+    width: 100vw;
+    height: 110vh;
+    background-image: url(Immagine\ 05-12-25\ -\ 18.06\ \(1\).jpg);
+    background-position: top center;
+    background-size: cover;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 40px;
+    align-items: center;       
+    text-align: center; 
+}
+
+/* Text inside hero */
+.myheroimage p {
+  position: relative;
+  z-index: 1;                /* so it appears above the overlay */
+  margin: 0.2rem 0;
+}
+
+.myherotitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.hero-left {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* SECTION SPACING */
+.salon-about,
+#section-products {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Service box border style */
+.service-box {
+    border: 2px solid #3b2a23; /* deep brown like the text */
+    border-radius: 12px;       /* softer corners */
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+a {
+  color: #3b2a23;
+  text-decoration: underline;
+  text-decoration-color: #c49a6c; /* elegant gold */
+}
+a:hover {
+  text-decoration-color: #a67c52; /* darker gold on hover */
+}
+
+/* PRODUCT IMAGES */
+.salon-product-img {
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect for product images */
+.salon-product-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+/* PRODUCT DESCRIPTION TEXT */
+.product-description {
+  font-size: 0.95rem;
+  color: #4a3a2a;
+}
+
+.lead {
+  color: #4a3a2a;
+}
+
+
+/* CHRISTMAS THEME */
+body.theme-christmas {
+    background-color: #8bb199;
+    color: inherit;
+}
+
+/* Make all text white in Christmas mode */
+body.theme-christmas,
+body.theme-christmas * {
+    color: #ffffff !important;
+}
+
+/* Fix hero text staying white in Christmas mode */
+body.theme-christmas .myheroimage *,
+body.theme-christmas .myheroimage .myherotitle,
+body.theme-christmas .myheroimage p,
+body.theme-christmas .myheroimage .hero-left {
+    color: #3b2a23 !important; /* original dark brown */
+}
+
+    .site-footer {
+    background-color: #e8dccf;
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+    /* Footer Christmas Style */
+    body.theme-christmas .site-footer {
+  background-color: #0b5d3b; /* dark green */
+  color: white;
+}
+
+
+body.theme-christmas .site-footer p,
+body.theme-christmas .site-footer .fw-bold {
+    color: #ffffff !important;  /* force white text */
+}
+
+
+body.theme-christmas .site-footer p[style] {
+    opacity: 1 !important;  /* remove the light opacity so it's readable */
+}
+
+
+/* Navbar Christmas */
+body.theme-christmas #mainNav {
+    background-color: #0b5d3b !important; /* dark green */
+}
+
+
+/* Little green border under hero */
+body.theme-christmas .myheroimage {
+    border-bottom: 4px solid #0b5d3b;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+/* Buttons in Christmas mode */
+body.theme-christmas .btn {
+    background-color: #c1121f;
+    color: white;
+    border: 1px solid #b8860b;
+}
+
+body.theme-christmas .btn:hover {
+    background-color: #a00e19;
+}

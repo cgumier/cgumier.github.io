@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="pandoc">
+  <meta name="author" content="Cecilia Gumier">
+  <title>Area Numero 6 Milano</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^5/dist/reset.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^5/dist/reveal.css">
+  <style>
+    .reveal .sourceCode {  /* see #7635 */
+      overflow: visible;
+    }
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^5/dist/theme/solarized.css" id="theme">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide">
+  <h1 class="title">Area Numero 6 Milano</h1>
+  <p class="subtitle">Web Communication Project</p>
+  <p class="author">Cecilia Gumier</p>
+</section>
+
+<section id="what-is-this-website" class="slide level2">
+<h2>What is this website?</h2>
+<p>It is a website for <strong>Area Numero 6</strong>,<br />
+a modern hair salon in the center of Milan,<br />
+which currently does not have an official website.</p>
+<p><img data-src="whatis.jpg" style="width:60.0%" /></p>
+</section>
+<section class="slide level2">
+
+<h3 id="why-i-chose-this-project">Why I chose this project?</h3>
+<p>I personally know this salon, and I always felt that a website would
+be extremely useful to check services, prices, opening hours and the
+general atmosphere.<br />
+Since these details were not available online, I decided to
+<strong>design a complete, clear and modern website</strong> that could
+fill this gap.</p>
+</section>
+<section class="slide level2">
+
+<h3 id="which-are-the-project-goals">Which are the project goals?</h3>
+<ul>
+<li>Present the salon, its style and atmosphere<br />
+</li>
+<li>Show services and price range<br />
+</li>
+<li>Display salon products and gallery<br />
+</li>
+<li>Help visitors find contact details and directions</li>
+</ul>
+<p><img data-src="coppia1.jpg" style="width:45.0%" /> <img
+data-src="coppia2.jpg" style="width:50.0%" /></p>
+</section>
+<section id="whats-my-target-audience" class="slide level2">
+<h2>What’s my target audience?</h2>
+<p>The website is designed for:</p>
+<ul>
+<li>Existing clients of Area Numero 6</li>
+<li>New potential clients who can now check the salon’s services
+online</li>
+<li>People looking for a hair salon nearby<br />
+</li>
+<li>Visitors who want quick, clear information such as:
+<ul>
+<li>services<br />
+</li>
+<li>prices<br />
+</li>
+<li>opening hours<br />
+</li>
+<li>contact information</li>
+</ul></li>
+</ul>
+</section>
+<section id="overall-page-structure" class="slide level2">
+<h2>Overall page structure</h2>
+<ol type="1">
+<li>Navigation bar<br />
+</li>
+<li>Hero image<br />
+</li>
+<li>About the salon</li>
+<li>Services</li>
+<li>Products (interactive)<br />
+</li>
+<li>Gallery (carousel)<br />
+</li>
+<li>Theme selector (Christmas mode)<br />
+</li>
+<li>Contact &amp; map<br />
+</li>
+<li>Opening hours<br />
+</li>
+<li>Useful information<br />
+</li>
+<li>Footer</li>
+</ol>
+</section>
+<section id="technologies-used" class="slide level2">
+<h2>Technologies used</h2>
+<p>The project combines different web technologies to create a complete
+and interactive user experience.</p>
+</section>
+<section class="slide level2">
+
+<h3 id="html">HTML</h3>
+<ul>
+<li>Page structure</li>
+<li>Sections, headings, lists</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="css">CSS</h3>
+<ul>
+<li>Layout</li>
+<li>Colors</li>
+<li>Hover effects</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="javascript">JAVASCRIPT</h3>
+<ul>
+<li>Interactivity</li>
+<li>Theme switch</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<h3 id="bootstrapt">BOOTSTRAPT</h3>
+<ul>
+<li>Navbar<br />
+</li>
+<li>Grid system<br />
+</li>
+<li>Carousel</li>
+</ul>
+</section>
+<section id="html-example" class="slide level2">
+<h2>HTML Example</h2>
+<p><img data-src="htmlexample.jpg" style="width:60.0%" /></p>
+</section>
+<section class="slide level2">
+
+<p>This example shows a part of the <em>Useful information</em>
+section.</p>
+<p>It includes:</p>
+<ul>
+<li>a semantic <code>&lt;section&gt;</code></li>
+<li>an internal anchor <code>id</code> for navigation</li>
+<li>heading <code>&lt;h2&gt;</code> to define title of the section</li>
+<li>an unordered list styled via CSS</li>
+<li><code>&lt;strong&gt;</code> to highlight key words</li>
+<li>emojies added using W3Schools</li>
+</ul>
+</section>
+<section id="css-example-1---hero-section" class="slide level2">
+<h2>CSS Example 1 - Hero section</h2>
+<p><img data-src="hero.jpg" style="width:60.0%" /></p>
+</section>
+<section class="slide level2">
+
+<h3 id="how-the-hero-works">How the hero works</h3>
+<ul>
+<li>Background-image in CSS</li>
+<li>Flexbox for centering</li>
+<li>Full viewport height</li>
+</ul>
+</section>
+<section id="css-example-2---custom-service-boxes" class="slide level2">
+<h2>CSS Example 2 - Custom service boxes</h2>
+<p><img data-src="servicebox.jpg" style="width:60.0%" /></p>
+</section>
+<section class="slide level2">
+
+<h3 id="how-the-service-boxes-work">How the service boxes work</h3>
+<ul>
+<li>Hover animation:</li>
+</ul>
+<p>when the cursor moves over a service box, it gently shifts upward and
+increases its shadow, giving visual feedback to the user</p>
+</section>
+<section id="js-example-1---products" class="slide level2">
+<h2>JS Example 1 - Products</h2>
+<p><img data-src="js.jpg" style="width:60.0%" /></p>
+<p>The product section uses <strong>JavaScript</strong> to show/hide
+descriptions when an image is clicked.</p>
+</section>
+<section class="slide level2">
+
+<h3 id="js-logic-visual-example">JS logic – visual example</h3>
+<p>How it works:</p>
+<ul>
+<li>Each product image has a <code>data-product</code> attribute<br />
+</li>
+<li>JavaScript reads this attribute<br />
+</li>
+<li>When clicked, the matching <code>&lt;div&gt;</code> becomes visible
+or hidden</li>
+</ul>
+<p>JavaScript detects which product is clicked through the dataset
+attribute and toggles the visibility of the corresponding
+description.</p>
+</section>
+<section id="js-example-2---theme-switch-cookies" class="slide level2">
+<h2>JS Example 2 - Theme switch + cookies</h2>
+<p><img data-src="js2.jpg" style="width:50.0%" /></p>
+<p>The site includes a <strong>Christmas Theme mode</strong> that
+changes:</p>
+<ul>
+<li>background colors</li>
+<li>text colors</li>
+<li>navbar</li>
+<li>footer</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<p>When the user clicks “Christmas Theme”:</p>
+<ul>
+<li>A CSS class <code>theme-christmas</code> is added to
+<code>&lt;body&gt;</code><br />
+</li>
+<li>The entire color palette changes</li>
+<li>A <strong>cookie</strong> is saved with the theme name<br />
+</li>
+<li>On subsequent visits, the selected theme is automatically
+restored</li>
+</ul>
+</section>
+<section id="bootstrap-example---carousel" class="slide level2">
+<h2>BOOTSTRAP Example - Carousel</h2>
+<p><img data-src="carousel1.jpg" style="width:50.0%" /></p>
+</section>
+<section class="slide level2">
+
+<p>The gallery uses the <strong>Bootstrap Carousel
+component</strong>.</p>
+<p>Features:</p>
+<ul>
+<li>Automatic slide rotation<br />
+</li>
+<li>Manual controls (previous / next)<br />
+</li>
+<li>Responsive full-width images</li>
+</ul>
+</section>
+<section id="project-choices" class="slide level2">
+<h2>Project choices</h2>
+<ul>
+<li>Images are kept in the root folder to ensure stability during Pandoc
+and Reveal.js conversion.<br />
+</li>
+<li>In a production environment, assets would be organized into
+dedicated folders.</li>
+</ul>
+</section>
+<section id="conclusion" class="slide level2">
+<h2>Conclusion</h2>
+<p>My website for <strong>Area Numero 6</strong> aims to:</p>
+<ul>
+<li>present the identity and atmosphere of the salon<br />
+</li>
+<li>offer clear and well-organised information<br />
+</li>
+<li>include interactive elements to improve the user experience<br />
+</li>
+<li>show that I can combine <strong>HTML</strong>, <strong>CSS</strong>,
+<strong>Bootstrap</strong>, and <strong>JavaScript</strong></li>
+</ul>
+<p>This project allowed me to apply what we learned in class to a real
+use case.</p>
+</section>
+<section id="thank-you-for-your-attention" class="slide level2">
+<h2>Thank you for your attention!</h2>
+</section>
+<section class="slide level2">
+
+</section>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/reveal.js@^5/dist/reveal.js"></script>
+
+  <!-- reveal.js plugins -->
+  <script src="https://unpkg.com/reveal.js@^5/plugin/notes/notes.js"></script>
+  <script src="https://unpkg.com/reveal.js@^5/plugin/search/search.js"></script>
+  <script src="https://unpkg.com/reveal.js@^5/plugin/zoom/zoom.js"></script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: false,
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: false,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: true,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'default',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // reveal.js plugins
+        plugins: [
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    </body>
+</html>
